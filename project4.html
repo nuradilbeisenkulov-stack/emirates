@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emirates — Бронирование</title>
+    <link rel="stylesheet" href="project4.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="project.html" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Emirates_logo.svg" alt="Emirates Logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="project.html">Главная</a></li>
+                    <li><a href="project2.html">Классы обслуживания</a></li>
+                    <li><a href="project3.html">Направления</a></li>
+                    <li><a href="project4.html" class="active">Бронирование</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="page-header">
+            <h1 class="section-title">Оформление авиабилета</h1>
+            <p class="section-subtitle">Заполните данные пассажира для резервирования места на рейсе</p>
+        </div>
+
+        <div class="booking-layout">
+            <div class="booking-form-card">
+                <form action="project.html">
+                    <div class="form-group">
+                        <label>Выберите маршрут</label>
+                        <select>
+                            <option>Алматы (ALA) — Дубай (DXB) | EK 241</option>
+                            <option>Дубай (DXB) — Лондон (LHR) | EK 001</option>
+                            <option>Дубай (DXB) — Токио (NRT) | EK 318</option>
+                            <option>Дубай (DXB) — Нью-Йорк (JFK) | EK 201</option>
+                            <option>Дубай (DXB) — Париж (CDG) | EK 073</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Класс обслуживания</label>
+                        <select>
+                            <option>Эконом-класс (Economy Class)</option>
+                            <option>Бизнес-класс (Business Class)</option>
+                            <option>Первый класс (First Class)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Имя и Фамилия (латиницей, как в паспорте)</label>
+                        <input type="text" placeholder="IVAN IVANOV" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Электронная почта</label>
+                        <input type="email" placeholder="example@mail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Контактный телефон</label>
+                        <input type="tel" placeholder="+7 (700) 000-00-00" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Особые пожелания по питанию или месту</label>
+                        <textarea rows="4" placeholder="Например: место у иллюминатора, вегетарианское меню"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Подтвердить бронирование</button>
+                </form>
+            </div>
+
+            <div class="booking-sidebar">
+                <div class="sidebar-card">
+                    <h3>Нормы провоза багажа</h3>
+                    <ul>
+                        <li><strong>Эконом-класс:</strong> ручная кладь до 7 кг, багаж до 30 кг.</li>
+                        <li><strong>Бизнес-класс:</strong> 2 места ручной клади до 7 кг, багаж до 40 кг.</li>
+                        <li><strong>Первый класс:</strong> 2 места ручной клади до 7 кг, багаж до 50 кг.</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3>Служба поддержки</h3>
+                    <ul>
+                        <li><strong>Круглосуточная линия:</strong> +971 600 555 555</li>
+                        <li><strong>Email:</strong> support@emirates-demo.com</li>
+                        <li><strong>Офис:</strong> Emirates Group Headquarters, Dubai, UAE</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
